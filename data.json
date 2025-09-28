@@ -1,0 +1,89 @@
+{
+  "categories": [
+    {
+      "id": "0",
+      "title": "All"
+    },
+    {
+      "id": "1",
+      "title": "Bread"
+    },
+    {
+      "id": "2",
+      "title": "Cake"
+    },
+    {
+      "id": "3",
+      "title": "Coffee"
+    },
+    {
+      "id": "4",
+      "title": "Smoothie"
+    }
+  ],
+  "products": [
+    {
+      "id": "3",
+      "category": "Bread",
+      "title": "Healthy Sesame Multigrain Loaf",
+      "price": 5800,
+      "image": "/images/3.png"
+    },
+    {
+      "id": "4",
+      "category": "Bread",
+      "title": "Golden Classic Sliced Bread",
+      "price": 6400,
+      "image": "/images/4.png"
+    },
+    {
+      "id": "8",
+      "category": "Cake",
+      "title": "Strawberry Glaze Cheesecake",
+      "price": 12500,
+      "image": "/images/8.png"
+    },
+    {
+      "id": "9",
+      "category": "Coffee",
+      "title": "Creamy Classic Hot Cappuccino",
+      "price": 8000,
+      "image": "/images/9.png"
+    },
+    {
+      "id": "10",
+      "category": "Coffee",
+      "title": "Iced Caramel Latte Bliss",
+      "price": 9500,
+      "image": "/images/10.png"
+    },
+    {
+      "id": "11",
+      "category": "Coffee",
+      "title": "Bold Roast Hot Black Coffee",
+      "price": 8000,
+      "image": "/images/11.png"
+    },
+    {
+      "id": "12",
+      "category": "Coffee",
+      "title": "Whipped Ice Mocha Craze",
+      "price": 8500,
+      "image": "/images/12.png"
+    },
+    {
+      "id": "13",
+      "category": "Smoothie",
+      "title": "Frosted Berry Smoothie Burst",
+      "price": 7800,
+      "image": "/images/13.png"
+    },
+    {
+      "id": "14",
+      "category": "Smoothie",
+      "title": "Frosted Strawberry Smoothie Burst",
+      "price": 7800,
+      "image": "/images/14.png"
+    }
+  ]
+}
