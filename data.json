@@ -23,13 +23,6 @@
   ],
   "products": [
     {
-      "id": "3",
-      "category": "Bread",
-      "title": "Healthy Sesame Multigrain Loaf",
-      "price": 5800,
-      "image": "/images/3.png"
-    },
-    {
       "id": "4",
       "category": "Bread",
       "title": "Golden Classic Sliced Bread",
@@ -84,6 +77,22 @@
       "title": "Frosted Strawberry Smoothie Burst",
       "price": 7800,
       "image": "/images/14.png"
+    },
+    {
+      "id": "e6ad",
+      "productName": "",
+      "category": "Smoothie",
+      "price": "500",
+      "confirm": true,
+      "title": "Apple"
+    },
+    {
+      "id": "f14b",
+      "productName": "",
+      "category": "Smoothie",
+      "price": "200",
+      "confirm": true,
+      "title": "Banana"
     }
   ]
 }

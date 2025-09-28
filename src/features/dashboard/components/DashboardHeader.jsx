@@ -9,6 +9,7 @@ import {
 } from "@/components/ui/breadcrumb";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useRouter } from "next/navigation";
 
 
 const StepUi = ({title, href }) => {
@@ -24,6 +25,7 @@ const StepUi = ({title, href }) => {
 
 
 const DashboardHeader = ({ steps = [], currentPageTitle = "" }) => {
+  const router = useRouter();
   return (
     <header className="flex justify-between items-center px-5 py-3 border-b">
       <Breadcrumb>
@@ -42,10 +44,10 @@ const DashboardHeader = ({ steps = [], currentPageTitle = "" }) => {
       </Breadcrumb>
 
       <div className="flex gap-2">
-        <Button variant={`outline`} size={`icon`}>
+        <Button onClick={() => router.back()}  variant={`outline`} size={`icon`} >
           <ChevronLeft />
         </Button>
-        <Button variant={`outline`} size={`icon`}>
+        <Button onClick={() => router.forward()} variant={`outline`} size={`icon`}>
           <ChevronRight />
         </Button>
       </div>

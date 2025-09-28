@@ -11,3 +11,19 @@ export const destoryProduct = (id) => {
     });
   
 };
+
+export const storeProduct = (payload) => {
+  return fetch(productApiUrl,{
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+};
+
+export const updateProduct = (payload,id) => {
+  return fetch(`${productApiUrl}/${id}`,{
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+};
